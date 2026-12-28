@@ -1,0 +1,2 @@
+# Security
+The site is static, with no account, real event, ticket, booking, contact form, financial action, location data, external runtime connection, audio or video. CSP blocks connections, forms and objects. Source content is escaped by the generator. Storage contains normalized synthetic identifiers only, never typed search text. The conflict model rejects overlapping fictional sessions and invalid IDs. Report actual issues privately using synthetic steps; do not include private information. Never weaken checks to force publication.
