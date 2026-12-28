@@ -1,0 +1,19 @@
+{
+ "base":"https://brajesh31-dev.github.io/afterimage-assembly-programme/",
+ "works":[
+ {"slug":"interference","title":"Interference Field","medium":"Light","label":"01 / Light study","description":"Two bands of coloured light intersect in a fictional chamber. Their shifting visual contrast is the subject of the study; no video or real installation is represented.","reading":"The original plate uses overlapping diagonals and a dark gap. Read the narrow interval between the amber and violet as part of the composition rather than an empty margin."},
+ {"slug":"still-fold","title":"Still Fold","medium":"Object","label":"02 / Object study","description":"A conceptual folded plane leaves a distinct shadow at a quiet edge. This fictional visual artwork explores the relation of a crease and an implied volume.","reading":"A simple sequence of triangular faces creates a folded silhouette. The original illustration is a geometric study, not a construction drawing or product specification."},
+ {"slug":"red-index","title":"Red Index","medium":"Print","label":"03 / Print study","description":"A repeated red mark changes density across a dark field, creating a deliberately irregular rhythm.","reading":"Compare the grouping of the marks with the broad blank column. The sequence was composed as a silent graphic exercise rather than a reproduction of a poster or an existing artwork."},
+ {"slug":"night-window","title":"Night Window","medium":"Light","label":"04 / Light study","description":"A fictional aperture exposes a luminous ring against a deep violet surface; the changing visual emphasis is represented with a static conceptual plate.","reading":"The ring is interrupted by a thin horizontal line, leading the eye from the edge of the frame into the centre. No projection, audio, video or real venue is supplied."}
+ ],
+ "sessions":[
+ {"id":"one-field","night":"Night 01","start":"18:00","end":"18:45","work":"interference"},
+ {"id":"one-fold","night":"Night 01","start":"18:30","end":"19:15","work":"still-fold"},
+ {"id":"one-index","night":"Night 01","start":"18:45","end":"19:30","work":"red-index"},
+ {"id":"one-window","night":"Night 01","start":"20:00","end":"20:45","work":"night-window"},
+ {"id":"two-index","night":"Night 02","start":"18:00","end":"18:45","work":"red-index"},
+ {"id":"two-window","night":"Night 02","start":"18:30","end":"19:15","work":"night-window"},
+ {"id":"two-field","night":"Night 02","start":"18:45","end":"19:30","work":"interference"},
+ {"id":"two-fold","night":"Night 02","start":"20:00","end":"20:45","work":"still-fold"}
+ ]
+}
