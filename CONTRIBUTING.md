@@ -1,0 +1,2 @@
+# Contributing
+Add original meaningful visual studies and complete fictional descriptions. Preserve the disclosure that no event is real. Do not include borrowed poster artwork, sound, footage, personal records, real arrangements or commercial claims. Maintain stable IDs and valid intervals; update the model fixtures when changing the schedule. Generate both source output and tests; distinguish genuine browser evidence from synthetic checks. Report provenance and accessibility changes explicitly.
